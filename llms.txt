@@ -1,0 +1,30 @@
+# SonusZen Label Reference
+
+> Independent label reference for SonusZen, a vitamin and botanical supplement for hearing wellness. Affiliate-funded and independent of the brand and its sellers. Facts checked 7 December 2026.
+
+## Key facts
+- Serving 1 capsule; 60 servings per container; take with 8 oz of water.
+- The label carries no allergen statement.
+- Purchased online via the vendor's order page; BuyGoods is the retailer.
+- Refund window: 60 days from the order date per the returns page; all bottles returned with the packing slip.
+- No clinical trial on the finished SonusZen formula was found in our search.
+- Order page calls one bottle a 30-day supply; the label's serving gives 60 days.
+- Label lines (per serving): Vitamin C (as ascorbic acid) 60 mg (67% DV); Niacin (as niacinamide) 2.5 mg (16% DV); Vitamin B-6 (as pyridoxal-5-phosphate) 3.4 mg (200% DV); Folate 170 mcg DFE (100 mcg folic acid) (43% DV); Vitamin B-12 (as cyanocobalamin) 100 mcg (4167% DV); Hawthorn (Crataegus monogyna) Berry Extract 175 mg; Garlic (Allium sativum) Powder 150 mg; Olive (Olea europaea) Leaf Extract 125 mg; Hibiscus (Hibiscus sabdariffa) Flower Powder 100 mg; Buchu (Agathosma betulina) Leaf Concentrate 25 mg; Juniper (Juniperus communis) Berry Powder 15 mg; Green Tea (Camellia sinensis) 50% Extract 15 mg
+- Prices per order page: Pair of Bottles $79/bottle, total $158 ($9.99 shipping added), Six-Bottle Supply $49/bottle, total $294 (Ships free), Three-Bottle Supply $69/bottle, total $207 (Ships free)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://sonuszen-org.vercel.app/): overview and product information
+- [Benefits](https://sonuszen-org.vercel.app/#benefits)
+- [How It Works](https://sonuszen-org.vercel.app/#how-it-works)
+- [Ingredients](https://sonuszen-org.vercel.app/#ingredients)
+- [Pricing](https://sonuszen-org.vercel.app/#pricing)
+- [FAQ](https://sonuszen-org.vercel.app/#faqs)
+- [Sources](https://sonuszen-org.vercel.app/#sources): educational resources
+- [Privacy Policy](https://sonuszen-org.vercel.app/privacy-policy/)
+- [Terms of Use](https://sonuszen-org.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://sonuszen-org.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://sonuszen-org.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://sonuszen-org.vercel.app/shipping-policy/)
+- [Refund Policy](https://sonuszen-org.vercel.app/refund-policy/)
